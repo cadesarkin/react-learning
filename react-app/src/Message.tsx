@@ -1,8 +1,8 @@
-function Message() {
-    const name = 'Cade';
-    if (name)
-        return <h1>Hello {name}</h1>;
-    return <h1>Hello Stranger</h1>;
-}
+let count = 0;
+
+const Message = () => {
+  count++;
+  return <h1>Message Component Rendered {count} times</h1>;
+};
 
 export default Message;
